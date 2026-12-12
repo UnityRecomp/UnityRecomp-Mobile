@@ -1,0 +1,9 @@
+LIBRARY oracle
+EXPORTS
+    combine
+    choose
+    repeat_sum
+    flag_bits
+    stack_widths
+    sse_mix
+    unsupported_call
